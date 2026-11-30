@@ -1,0 +1,10 @@
+dist/
+build/
+__pycache__/
+*.pyc
+*.spec
+*.zip
+*.exe
+.venv/
+.vscode/
+assets/sons/musica.mp3
