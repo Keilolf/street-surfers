@@ -17,3 +17,11 @@ ESC: pausar ou continuar o jogo.
 COMO ABRIR O JOGO
 
 Extraia todos os arquivos do ZIP e abra o StreetSurfers.exe. Não é necessário instalar nenhum programa adicional. Apenas mantenha os arquivos e as pastas juntos para que o jogo funcione corretamente.
+
+## Download
+
+O jogo está disponível para Windows 64 bits e não necessita de instalação.
+
+[Baixar Street Surfers v1.0.0](https://github.com/Keilolf/street-surfers/releases/download/v1.0.0/StreetSurfers_v1.0.0.zip)
+
+Após o download, extraia todos os arquivos e execute o StreetSurfers.exe.
